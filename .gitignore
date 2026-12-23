@@ -1,0 +1,4 @@
+/build/
+/data/
+*.set
+__pycache__/
